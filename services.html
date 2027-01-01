@@ -3,51 +3,150 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Knight Ops &amp; Solutions</title>
+    <title>Services    |    Knight Ops &amp; Solutions</title>
 
     <style>
         body {
-            background-color: #F7F4E4;
-            color: #493629;
-            fontfamily; Arial, sans-seriff;}
-
-        h1 {
-            font-size: 42px;
-            text-align: center;
+            background-color: F7F4EF;
+            color: #49629;
+            font-family: Arial, sans-serif;
+            margin: 0;
         }
 
-        h2 {
-            text-align: center;
-        }
-
-        p {
-            text-align: center;
-            font-size: 18px;
-        }
-
-        button {
+        nav {
             background-color: #493629;
+            display: flex;
+            justify-content: center;
+            gap: 35px;
+            padding: 20px;
+        }
+
+        nav a {
             color: white;
-            padding: 14px 24px;
-            border: one;
-            border-radius: 6px;
-            font-size: 16px;
-            curson; pointer;
+            text-decoration: none;
+            fontsize: 16px;
+            font-weight: bold;
+        }
+
+        .page-heading {
+            text-align: center;
+            padding; 45px 20px 25px;
+        }
+
+        .page-heading h1 {
+            fontsize: 42px;
+        }
+
+        .page-heading p {
+            font-size: 18px;
+            line-height: 1.7;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .service-container {
+            max-width: 950px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .service card {
+            background-color: white;
+            padding: 30px
+            margin-bottom: 25px;
+            border radius: 10px;
+        }
+
+        .service-card h2 {
+            font-size; 27px
+        }
+
+        .service-card p {
+            line-height: 1.7;
+        }
+        
+        .service-card li {
+            margin-bottom: 12px;
+            line-height: 1.5;
+        }
+        
+        .back-link {
             display: block;
-            margin: 25px auto 0;
+            text-align: center;
+            margin: 35px;
+            color: #493626;
+            font-weight: bold;
+        }
+        @media (max-width: 600px) {
+            nav {
+                gap: 20px;
+            }
+
+            .page-heading h1 {
+                font-size: 34x;
+            }
+
+            .service-card {
+                padding: 22px;
+            }
         }
     </style>
-</head>
+</head>       
 
 <body>
-    
-    <h1>Knight Ops &amp; Solutions</h1>
-    
-    <h2>Smarter Solutions. Stronger Results.</h2>
 
-    <p>Helping businesses operate smarter, work better, and grow with confidence.</p>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+    <nav>
 
-    <button>Explore Our Services</button>
+        <header class="page-heading">
+            <h1>Our Services</h1>
+            <p>
+                Practical digital services nd flexible freelance
+                solutions designed to help individuals and businesses
+                move forward.
+            </p>
+        </header>
 
-</body>
-</html>
+        <main class="service-continer">
+
+            <section class="service-card">
+                <h2>Digital Services</h2>
+            </p>
+                 Helping businesses build their online presence,
+                reach new audiences, and grow through practical
+                digital solutions.
+
+            </p>
+
+            </ul>
+                <li>Website Creation &amp; Development</li>
+                <li>Digital Marketing</li>
+                <li> Online Business Support</li>
+
+            </ul>
+            </section>
+
+            <section class=:service-card">
+                <h2>Freelance Services</h2>
+                <p>
+                    Exploring Flexible freelance services and project-based opportunities that help
+                    individuals and businesses get things done.
+                <p>
+
+                    <ul>
+                        <li>General Freelance Work</li>
+                        <li> Online Project Assistance</li>
+                        <li> Digital Support</li>
+                        <li> Remote Work Opportunities</li>
+                    </ul>
+            </section>
+        </main>
+
+        <a class="back-link" href="index.html">
+            Return to home page
+        </a>
+
+    </body>
+    <html>
